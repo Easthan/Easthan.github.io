@@ -208,6 +208,9 @@ content:
       - name: file
         label: Audio, video, or photo file
         type: file
+      - name: youtube
+        label: YouTube link (for videos; used instead of the file)
+        type: string
       - name: poster
         label: Video cover image (videos only)
         type: image

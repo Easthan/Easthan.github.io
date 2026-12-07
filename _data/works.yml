@@ -18,6 +18,25 @@
   wide: true
   on_home: false
 
+- title: "Cosmos Laundromat, re-scored"
+  title_note: ""
+  category: screen
+  label: Film scoring
+  description: "A new score for Blender Studio’s short film *Cosmos Laundromat*, built around felt-piano improvisation and synthesis."
+  home_description: "A new score for the short film *Cosmos Laundromat*, built around felt piano and synthesis."
+  credit: "Picture: *Cosmos Laundromat* by Blender Studio (CC BY 4.0). Music: Ethan Stirnemann."
+  media: video
+  file: /assets/video/cosmos-laundromat-rescore.mp4
+  youtube: ""
+  poster: /assets/img/posters/cosmos-laundromat.webp
+  badge: ""
+  detail: Scoring to picture
+  year: "2026"
+  duration: "12:10"
+  status: ""
+  wide: false
+  on_home: true
+
 - title: "SPACETIME, re-scored"
   title_note: ""
   category: screen
@@ -52,7 +71,7 @@
   duration: "0:22"
   status: ""
   wide: false
-  on_home: true
+  on_home: false
 
 - title: 2D Platformer
   title_note: ""

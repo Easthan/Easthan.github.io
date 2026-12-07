@@ -71,7 +71,7 @@
   duration: "0:22"
   status: ""
   wide: false
-  on_home: false
+  on_home: true
 
 - title: 2D Platformer
   title_note: ""
@@ -107,7 +107,7 @@
   duration: "3:22"
   status: In progress
   wide: false
-  on_home: true
+  on_home: false
 
 - title: Silhouettes Down the Fretboard
   title_note: ""

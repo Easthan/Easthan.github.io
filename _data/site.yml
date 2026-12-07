@@ -5,4 +5,6 @@ nav_home: Home
 nav_works: Works
 nav_about: About
 nav_contact: Contact
-social: []
+social:
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/ethan-stirnemann-b69260450/

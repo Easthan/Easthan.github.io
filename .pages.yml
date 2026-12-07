@@ -362,6 +362,17 @@ content:
       - name: short_bio
         label: Short bio
         type: text
+      - name: downloads
+        label: Downloads under the short bio (CV, agreement)
+        type: object
+        list: true
+        fields:
+          - name: label
+            label: Link text
+            type: string
+          - name: file
+            label: File
+            type: file
       - name: approach_label
         label: Approach - small label
         type: string

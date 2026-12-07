@@ -32,9 +32,15 @@ facts:
 short_bio_title: "Short bio: for programs & press"
 short_bio: "Ethan Stirnemann is a Knoxville-based composer and producer studying composition at the University of Tennessee. His music spans chamber works, electronic production in Ableton Live, and scoring for film and games. He performs with the UTK Electroacoustic Ensemble."
 
+downloads:
+  - label: CV (PDF)
+    file: /assets/docs/Ethan_Stirnemann_CV.pdf
+  - label: Commission agreement (PDF)
+    file: /assets/docs/Ethan_Stirnemann_Commission_Agreement.pdf
+
 approach_label: Approach
 approach_headline: ""
-approach_text: "A lot of my writing happens in Ableton Live, where acoustic instruments, synthesis, and recorded sound can share the same piece. Whether I’m writing for a piano trio, a film scene, or a game, I’m interested in how music shapes what people feel and notice, and in using technology to get there."
+approach_text: "Much of Ethan’s writing happens in Ableton Live, where acoustic instruments, synthesis, and recorded sound can share the same piece. Whether he is writing for a piano trio, a film scene, or a game, he is interested in how music shapes what people feel and notice, and in using technology to get there."
 
 skills_label: "Skills & tools"
 skills_headline: What I work with

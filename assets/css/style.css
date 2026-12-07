@@ -996,3 +996,6 @@ button { font: inherit; color: inherit; }
   .status::before { animation: none; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
+
+/* Downloads under the short bio (CV, agreement) */
+.bio-downloads { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 16px; }

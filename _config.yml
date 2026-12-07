@@ -1,7 +1,7 @@
 # Site settings for GitHub Pages (Jekyll).
 # All page text lives in the _data folder, editable in Pages CMS.
 title: Ethan Stirnemann
-url: https://easthan.github.io
+url: https://ethanstirnemann.com
 baseurl: ""
 # GoatCounter analytics code (the part before .goatcounter.com). Leave blank to turn off.
 goatcounter: easthan

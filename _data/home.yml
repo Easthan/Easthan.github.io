@@ -21,7 +21,7 @@ selected_label: Selected work
 selected_headline: "Scores, games, and *sound*."
 selected_link: All work
 
-areas_label: What I do
+areas_label: Areas of work
 areas_headline: "Acoustic writing, electronic tools, music for *picture* and *play*."
 areas:
   - title: Composition
@@ -39,7 +39,7 @@ areas:
 
 band_photo: /assets/img/keys-side-1600.webp
 band_photo_alt: "Close-up of hands playing a red MIDI keyboard beside a laptop and audio interface"
-band_quote: "I’m most at home where *acoustic writing* meets electronic sound."
+band_quote: "Most at home where *acoustic writing* meets electronic sound."
 
 about_photo: /assets/img/keys-close-900.webp
 about_photo_alt: "Hands on the keys and pads of a compact MIDI keyboard"

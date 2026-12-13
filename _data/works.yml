@@ -1,5 +1,23 @@
 # Each entry is one card on the Works page (in this order).
 # media: audio, video, or photo.  category: concert, screen, electronic, or improvisation.
+- title: Grasping at the Unreachable Stars
+  title_note: ""
+  category: concert
+  label: "Concert music · flute and string orchestra"
+  description: "A slow, longing piece for solo flute and string orchestra. Ethan revised and engraved the score in 2026 for the University of Tennessee orchestra reading submission."
+  home_description: ""
+  credit: "[View the score (PDF)](/assets/docs/Grasping_at_the_Unreachable_Stars_Score.pdf). Audio is a MuseScore mockup."
+  media: audio
+  file: /assets/audio/grasping-at-the-unreachable-stars.mp3
+  poster: ""
+  badge: Score & mockup
+  detail: Flute and string orchestra
+  year: "2026"
+  duration: "6:48"
+  status: ""
+  wide: true
+  on_home: false
+
 - title: Regret
   title_note: ""
   category: concert
